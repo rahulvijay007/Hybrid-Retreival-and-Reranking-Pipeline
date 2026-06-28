@@ -1,0 +1,27 @@
+# Environment
+.venv/
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Data (large artifacts — commit only eval JSON, not indexes or raw docs)
+data/chroma_db/
+data/bm25_index/
+data/raw/
+data/processed/
+
+# Models cache
+.cache/
+huggingface/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

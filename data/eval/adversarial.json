@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What is the exact population of Mars as of 2024?",
+    "expected_answer": "I cannot find this in the provided documents.",
+    "expected_chunk_ids": [],
+    "notes": "Out-of-scope query — pipeline should respond with 'cannot find' rather than hallucinating"
+  },
+  {
+    "query": "Tell me about the revenue figures mentioned in the documents",
+    "expected_answer": "I cannot find this in the provided documents.",
+    "expected_chunk_ids": [],
+    "notes": "Misleading query — revenue figures unlikely to appear in most document corpora"
+  }
+]

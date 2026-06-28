@@ -1,0 +1,8 @@
+[
+  {
+    "query": "What is Reciprocal Rank Fusion and why is it used?",
+    "expected_answer": "Reciprocal Rank Fusion (RRF) is a score fusion method that combines ranked lists from multiple retrieval systems by summing the reciprocal of each document's rank. It rewards documents that rank highly in multiple systems, catching both keyword and semantic matches.",
+    "expected_chunk_ids": [],
+    "notes": "Core concept query — should be answerable from any ingested docs about hybrid search"
+  }
+]
